@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 18px;
+   
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0d1117;
+  color: #ffffff;
+}
+
+
+.logo{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+.logo-image{
+    align-items: center;
+    width: 80px;
+    height: 60px;
+}
+
+.navbar{
+    height: 70px;
+    width: 100vw;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #eee;
+    color: #1a1a1a;
+}
+
+.navbar-options{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    padding-right: 10px;
+}
+
+.hoe{
+    cursor: pointer;
+}
+
+.hoe:hover{
+    text-decoration: underline;
+    color: red;
+}
+
+
+.main{
+    background-color: #1a1a1a;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+
+}
+
+.main-image{
+    padding-top: 50px;
+   width:  448px;
+   height: 455px;
+   border-radius: 30%;
+   padding-right: 35px;
+
+}
+
+.main-content{
+    position: absolute;
+    padding-top: 35px;  
+}
+
+.main-heading{
+    margin-left: 450px;
+    color: red;
+    text-decoration: underline;
+}
+
+.main-tagline{
+    padding-top: 10px;
+    margin-left: 478px;
+    text-decoration: underline;
+color: blueviolet;
+}
+
+.main-text{
+    color: #00ff66;
+    margin-top: 45px;
+    font-size: larger;
+
+}
+.icons{
+    padding-top: 15px;
+    display: flex;
+    list-style-type: none ;
+    gap: 30px;
+}
+
+.icon{
+    color: yellow ;
+}
+
+.icon:hover{
+    transition: 0.2s;
+    transform: scale(1.8) 
+}
+
+
+.linkedin{
+  padding-top:20px ;
+}
+
+.instagram{
+padding-top: 20px; 
+}
+
+.github{
+  padding-top: 20px;
+}
+
+ .body{
+    padding-top: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upper{
+    margin-left: 25px;
+    margin-top: 75px;
+    text-decoration: underline;
+}
+
+.upper-parts{
+margin-top: 30px;
+}
+
+
+.body-text{
+    display: flex;
+    justify-content: center;
+}
+
+.first{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+.first img{
+    height: 250px;
+    width: 250px;
+}
+
+.second{
+    margin-top: 75px;
+    width: 100vw;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.second img{
+    width: 250px;
+    height: 250px;
+}
+
+.first-text{
+    width: 100vw;
+position: absolute;
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+margin-top: 270px;
+font-size: larger;
+
+}
+
+.pfc{
+margin-left: 45px;
+padding-right: 160px;
+}
+
+.pfb{
+padding-right: 150px;
+}
+
+
+.second-text{
+    width: 100vw;
+    display: flex;
+position: absolute;
+margin-top: 270px;
+font-size: larger;
+
+}
+
+.psf{
+    padding-left: 325px;
+}
+
+.pst{
+    padding-left: 225px;
+}
+
+.psb{
+    padding-left: 320px;
+}
+
+.core-heading{
+     margin-left: 25px;
+    margin-top: 75px;
+    text-decoration: underline;
+}
+
+.core-parts{
+    display: flex;
+    width: 100vw;
+    height: auto;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.core-parts img{
+     width: 250px;
+    height: 250px;
+}
+
+.core-text{
+    display: flex;
+  
+}
+
+.absp{
+    margin-left: 250px;
+}
+
+.obliquesp{
+    margin-left: 340px;
+}
+
+.lower-backp{
+    margin-left: 310px;
+}
+
+.lower-heading{
+margin-left: 25px;
+margin-top: 75px;
+text-decoration: underline;
+}
+
+.lower-parts{
+    margin-top: 30px;
+}
+
+.lower-text{
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.glutesp{
+    margin-right: 10px;
+    padding-right: 100px;
+}
+
+.hamsp{
+    padding-left: 80px;
+}
+
+.lower-second-text{
+    position: absolute;
+    margin-top: 250px;
+}
